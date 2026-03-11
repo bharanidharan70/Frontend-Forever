@@ -1,0 +1,27 @@
+/* card */
+#card img {
+    height: 220px;
+    object-fit: cover;
+    transition: 0.3s;
+
+}
+
+#card img:hover {
+    transform: translateY(-10px);
+}
+
+#responsive img {
+    margin-left: 260px;
+}
+
+#webdesign img {
+    margin-left: 260px;
+}
+
+#webdevelopment img {
+    margin-left: 260px;
+}
+
+#contacts img {
+    width: 400px;
+}
